@@ -1,4 +1,4 @@
-whisperx==3.4.2
+whisperx>=3.2.0
 torch>=2.1.0
 torchaudio>=2.1.0
 fastapi==0.115.6
